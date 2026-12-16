@@ -1,0 +1,14 @@
+{
+  "active": "auto",
+  "seasons": [
+    {
+      "id": "christmas",
+      "from": "12-01",
+      "to": "01-06",
+      "logo": "1vision365-xmas.png",
+      "banner": "Merry Christmas and a happy new year from 1Vision365!",
+      "snow": true,
+      "snow_exclude": ["/contact/"]
+    }
+  ]
+}
